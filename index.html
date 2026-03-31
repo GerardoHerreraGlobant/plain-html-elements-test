@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Custom Element Test</title>
+  <link rel="stylesheet" href="styles.css" type="text/css">
+</head>
+<body>
+
+  <!-- Use your custom tag here -->
+<calculator-element></calculator-element>
+
+  <!-- Load Angular bundles -->
+  <script src="polyfills.js" type="module"></script>
+  <script src="main.js" type="module"></script>
+
+  <script>
+    // Optional: Interact with the element via JS
+    const el = document.querySelector('calculator-element');
+    el.addEventListener('someOutputEvent', (event) => {
+      console.log('Angular output caught:', event.detail);
+    });
+  </script>
+</body>
+</html>
